@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "name": "ARABIX Android Providers",
+  "packages": [
+    {
+      "id": "arabix-android-smoke-test",
+      "name": "ARABIX Android Runtime Smoke Test",
+      "version": "1.0.0",
+      "runtime": "android-dex",
+      "url": "https://github.com/ASHx212/arabix-android-smoke-test/releases/download/v1.0.0/arabix-android-smoke-test.cs3",
+      "sha256": "dc5c7d942e651a2ad8c5319f3976902ca096c71bd12d8a1a57c247ff935212d9",
+      "publisherKeyId": "arabix-local-smoke-test",
+      "signature": "DZuF94xnFKZO+UQWX7Vw6PpQA4XB8NCjjo2hj0Tl6ywcN2EYilIGXOVwQczEDT+V6m8SaUkvcY8qBk4YlJ6rCg=="
+    }
+  ]
+}
